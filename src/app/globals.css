@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #C62828;
+  --color-primary-dark: #B71C1C;
+  --color-primary-light: #EF5350;
+  --color-secondary: #FFF5E6;
+  --color-secondary-dark: #FFE8CC;
+  --color-accent: #25D366;
+  --color-accent-dark: #1DA851;
+  --color-warm-brown: #5D4037;
+  --color-warm-brown-light: #8D6E63;
+  --color-cream: #FFF8F0;
+  --color-cream-dark: #F5E6D3;
+  --color-text-dark: #2D1B14;
+  --color-text-muted: #6D4C41;
+  --color-text-light: #A1887F;
+  --color-bg-warm: #FFFAF5;
+  --color-card-bg: #FFFFFF;
+  --color-border-light: #F0E0D0;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-cream);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-warm-brown-light);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-warm-brown);
+}
+
+/* Selection */
+::selection {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-text-dark);
+  font-family: var(--font-sans);
+}
